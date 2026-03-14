@@ -6,7 +6,7 @@ Requirements:
 - NumPy :)
 
 To run the code, simply execute the `main.py` file. 
-The model will be trained on first two chapters of "Little Prince" and will print similarity score between "little" and "prince" after training. 
+The model will be trained on first two chapters of "Little Prince" and will print similarity score between "draw" and "me" after training. 
 
 Here is example log output:
 ```
